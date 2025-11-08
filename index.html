@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stone Paper Scissor Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-wrapper">
+    <!-- Main Game Section -->
+    <div class="game-container">
+      <h1 class="title">🪨 Stone • 📄 Paper • ✂️ Scissor</h1>
+      <p class="subtitle">Beat the computer if you can!</p>
+
+      <div class="choices">
+        <button class="choice" data-choice="stone">🪨 Stone</button>
+        <button class="choice" data-choice="paper">📄 Paper</button>
+        <button class="choice" data-choice="scissor">✂️ Scissor</button>
+      </div>
+
+      <div class="result-box">
+        <p id="player-choice">You: —</p>
+        <p id="computer-choice">Computer: —</p>
+        <h2 id="result">Make your move!</h2>
+      </div>
+
+      <button id="reset-btn">🔄 Reset Game</button>
+    </div>
+
+    <!-- Scoreboard Section -->
+    <div class="score-card">
+      <h2>🏆 Scoreboard</h2>
+      <div class="score">
+        <p>You: <span id="player-score">0</span></p>
+        <p>Computer: <span id="computer-score">0</span></p>
+        <p>Ties: <span id="tie-score">0</span></p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Made with ❤️ by <a href="https://github.com/23f3000080" target="_blank">Ankit Kumar</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
